@@ -3,7 +3,7 @@ module github.com/UnitVectorY-Labs/hallucinateapi
 go 1.27.0 // GOVERSION
 
 require (
-	github.com/UnitVectorY-Labs/jsonschemaprofiles v0.1.3
+	github.com/UnitVectorY-Labs/jsonschemaprofiles v0.1.4
 	github.com/joho/godotenv v1.5.1
 	github.com/pb33f/libopenapi v0.45.2
 	github.com/spf13/cobra v1.10.2
@@ -36,5 +36,5 @@ require (
 	go.yaml.in/yaml/v3 v3.0.4 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.44.0 // indirect
-	golang.org/x/text v0.42.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 )
